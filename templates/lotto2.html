@@ -1,0 +1,8 @@
+<h1>產生的樂透號碼為：</h1>
+{% for i in lotto_nums %}
+    <h1>第{{ forloop.counter }}組 ：
+        {% for j in i %}
+            {{ j }}{% if not forloop.last %} , {% endif %}
+        {% endfor %}
+    </h1>
+{% endfor %}
